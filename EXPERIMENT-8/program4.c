@@ -1,3 +1,5 @@
+//NISARG PATEL
+//IT-104
 #include<stdio.h>
 #include<string.h>
 void manipulate_string(char *s1,char *s2)
