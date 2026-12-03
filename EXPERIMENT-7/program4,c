@@ -1,15 +1,3 @@
-/* MADE BY - UJAVAL ASHOK SHARMA
-   DDU - IT - F3
-   ROLL NO - 131
-   DATE - 02/08/2026*/
-
-// This is PSC lab manual's 7th experiment 4th practical//
-
-/* Program: Simple Calculator
-   Description: Takes two float input and performs a user-selected
-		arithmetic operations using a switch-case structure
-		and user-defined functions
-*/
 
 #include<stdio.h>
 #include<stdlib.h>
@@ -23,9 +11,9 @@ float division (float,float);
 
 int main()
 {	
-	float a,b;     // Inputs from user //
-	float k,l,m,n; // Variables to store the result of operations //
-	char c;        // Stores the operation symbol //
+	float a,b;     
+	float k,l,m,n; 
+	char c;      
 
 	printf("_________Please enter two numbers_________\n");
 	printf("Enter value for a: ");
@@ -34,9 +22,8 @@ int main()
 	printf("Enter value for b: ");
 	scanf("%f",&b);
 
-	getchar();  // Clears the enter key pressed after inputting numbers in input pipeline //
-
-	start:  // Label used to return here if user doesn't input a correct sign for arithmetic operation //
+	getchar(); 
+	start:   
 	
 	printf("___________PLEASE CHOOSE A PROCESS__________\n");
 	printf("Enter '+' sign for addition\nEnter '-' sign for substraction\nEnter '*' sign for multiplication\nEnter '/' sign for division\n");
@@ -44,7 +31,7 @@ int main()
 
 	switch(c)
 	{
-		case '+': // Case for performing addition //
+		case '+':
 		{
 			k = add (a,b); // Calling add function //
 			printf("Addition of %f and %f is %f: ",a,b,k);
@@ -72,14 +59,14 @@ int main()
 			}
 			break;
 		}
-		default : // If user doesn't input a correct sign for operation it will be stuck in a forever loop until it chooses a correct sign //
+		default : 
 		{
 			printf("Incorrect sign please enter appropiate sign to process\n");
 			goto start;
 		}
 	}
 
-	exit(0); // After successful operations the code will be end with a green flag // 
+	exit(0); 
 	return 0;
 }
 
