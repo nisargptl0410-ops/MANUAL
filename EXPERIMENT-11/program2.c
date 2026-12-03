@@ -1,20 +1,22 @@
+//NISARG PATEL
+//IT-104
 #include <stdio.h>
 
-// copies string t at the end of string s
+
 void mystrcat(char *s, char *t)
 {
-    // move s pointer to the end of the string (where '\0' is)
+   
     while (*s != '\0')
         s++;
 
-    // now copy every character of t, including the '\0' at the end
+    
     while (*t != '\0')
     {
         *s = *t;
         s++;
         t++;
     }
-    *s = '\0';   // terminate the new string
+    *s = '\0';   
 }
 
 int main()
