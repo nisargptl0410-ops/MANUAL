@@ -1,15 +1,15 @@
+//NISARG PATEL
+//IT-104
 #include <stdio.h>
-
-// finds the biggest element and returns its ADDRESS, not the value
 int *findmax(int arr[], int n)
 {
-    int *max = &arr[0];     // assume first element is the biggest
+    int *max = &arr[0];     t
     int i;
 
     for (i = 1; i < n; i++)
     {
         if (arr[i] > *max)
-            max = &arr[i];  // found a bigger one, remember its address
+            max = &arr[i];  
     }
     return max;
 }
@@ -26,9 +26,9 @@ int main()
     for (i = 0; i < n; i++)
         scanf("%d", &a[i]);
 
-    p = findmax(a, n);      // p now holds address of the max element
+    p = findmax(a, n);     
 
     printf("Maximum number is %d\n", *p);
-    printf("It is at index %ld\n", (long)(p - a));   // pointer subtraction gives index
+    printf("It is at index %ld\n", (long)(p - a));   
     return 0;
 }
