@@ -1,3 +1,5 @@
+//NISARG PATEL
+//IT-104
 #include<stdio.h>
 int sum_of_digits(int n)
 {
