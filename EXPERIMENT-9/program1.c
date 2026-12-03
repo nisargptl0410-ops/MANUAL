@@ -1,3 +1,5 @@
+//NISARG PATEL
+//IT-104
 #include <stdio.h>
 
 struct Student {
