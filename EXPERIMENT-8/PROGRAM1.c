@@ -1,3 +1,5 @@
+//NISARG PATEL
+//IT-104
 #include<stdio.h>
 float expo(int x,int y)
 {
