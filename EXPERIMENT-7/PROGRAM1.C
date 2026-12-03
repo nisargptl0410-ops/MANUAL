@@ -1,15 +1,5 @@
-/* MADE BY - UJAVAL ASHOK SHARMA
-   DDU - IT - F3
-   ROLL NO - 131
-   DATE - 02/08/2026*/
-
-// This is PSC lab manual's 7th experiment 1st practical//
-
-/* Program: printing = sign 81 times
-   Description: program is made to print '=' sign 81 times in a single line 
-		using user-defined functions 
-*/
-
+//NISARG PATEL
+//IT-104
 #include<stdio.h>
 
 // Declaring function below //
