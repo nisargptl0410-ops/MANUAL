@@ -18,7 +18,7 @@ int main()
 
     printf("Before swapping: x = %d, y = %d\n", x, y);
 
-    swap(&x, &y);   // we send the addresses, not the values
+    swap(&x, &y);   
 
     printf("After swapping:  x = %d, y = %d\n", x, y);
     return 0;
